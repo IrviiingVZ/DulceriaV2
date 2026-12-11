@@ -11,6 +11,7 @@ public class Producto {
         this.stock = stock;
     }
 
+    //agregamos metodos get y set para acceder a lo de la lista enlazaada con los productos
     public int getId() { return id; }
     public String getNombre() { return nombre; }
     public double getPrecio() { return precio; }
@@ -20,7 +21,7 @@ public class Producto {
         this.stock = stock;
     }
 
-    // Método para representar el producto como una cadena de texto
+    
     @Override
     public String toString() {
         return String.format("ID: %d | %-18s | Precio: $%.2f | Stock: %d", id, nombre, precio, stock);

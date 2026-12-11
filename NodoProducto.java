@@ -1,10 +1,10 @@
+//generamso nuestra clase nodo producto
 public class NodoProducto {
-    Producto dato;
-    NodoProducto siguiente;
+    Producto dato; //dulce
+    NodoProducto siguiente;//donde viene el producto siguiente
 
     public NodoProducto(Producto dato) {
         this.dato = dato;
         this.siguiente = null;
     }
 }
-//generamos nuestra lista enlazada de productos

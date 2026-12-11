@@ -18,7 +18,7 @@ public class ColaVentas {
         this.fin = null;
     }
 
-    //queue agrega al final de la cola 
+    //queue agrega el pedido al final de la cola 
     public void encolar(String detalleVenta) {
         NodoVenta nuevo = new NodoVenta(detalleVenta);
 
